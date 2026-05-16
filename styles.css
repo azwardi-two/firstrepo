@@ -1,0 +1,28 @@
+:root {
+  --bs-body-bg: #f8fafc;
+}
+
+body {
+  min-height: 100vh;
+}
+
+#todo-list .list-group-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+#todo-list .task-text {
+  flex: 1;
+  margin: 0 0.75rem;
+  word-break: break-word;
+}
+
+#todo-list .task-completed {
+  text-decoration: line-through;
+  color: rgba(33, 37, 41, 0.55);
+}
+
+#empty-state {
+  display: none;
+}
